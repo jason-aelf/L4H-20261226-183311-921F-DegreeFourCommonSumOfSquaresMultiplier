@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8fba73bfdf5a1404f87f70479a6359f97cca1c54b33a2ac622ac7eff96f49cd7",
-      "source": {
-        "revision": "afa89185b1d040dac3432fa20659596f62160a11",
-        "path": "README.md",
-        "sha256": "5a5ecd21a9eb1c53009acfd4f092101bb9ee10cd50004b398891939cdc40cf87",
-        "authors": [
-          "Yair Lavi"
-        ],
-        "locator": "Section 5, p. 14, final question (least common multiplier degree), degree at most 4 feasibility",
-        "prior_credit": "Lavi asks for the exact least degree in Section 5. Corollary 4 excludes every degree at most two and constructs a common multiplier of degree five."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist a common real polynomial multiplier of total degree at most 4, strictly positive on every real positive semidefinite order-five matrix with positive diagonal, such that each of the five source gap polynomials becomes a sum of squares after Gram substitution?",
@@ -35,7 +23,43 @@
           "title": "五阶公共平方和乘子的可行性（次数至多 4）",
           "value": "若证明不可行，最小次数为五。若证明可行，最小次数为三或四，由次数至多三的配套问题区分。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Positivity is strictly required only on the positive-diagonal PSD domain, including singular matrices. The formal polynomial identities use all F and real coordinates.",
+        "correspondence": {
+          "conclusion": "Feasibility at degree at most 4. A disproof forces the least degree to be five. A proof leaves three or four, to be separated by the degree-at-most-three companion question.",
+          "correspondence": "The sign-complement of the real regular representation decomposes orthogonally into the trivial representation and the five source Specht types with their multiplicities. The trivial gap vanishes. The linear map used in the target is onto this complement and fixes it. Substituting the linear maps to and from the orthogonal summands transports finite polynomial sums of squares, so the same multiplier works on the combined gap exactly when it works on each source gap.",
+          "definitions": "The target combines the five Specht gaps in the sign-complement of the real regular representation. Its trivial summand contributes zero. The oblique projection fixes the sign-complement and surjects onto it.",
+          "hypotheses": "The five gaps correspond to $(4,1),(3,2),(3,1,1),(2,2,1),(2,1,1,1)$. Each is the quadratic form of the permanent times identity minus the weighted permutation operator in that Specht module, with its invariant inner product. The matrix substitution is $A=F^{\\mathsf T}F$ for a real five-by-five variable matrix $F$. Every identity is polynomial in the entries of $F$ and the Specht coordinates. The degree is measured in the matrix entries before substitution. The same multiplier works for all five.",
+          "reviewer": "site-review-JMAwGUlzV9vXMhdYLNadsl0hea6wtxd9QD7gPL-gS4U",
+          "scope": "Section 5, p. 14, final question (least common multiplier degree), degree at most 4 feasibility",
+          "source_statement": "Does there exist a common real polynomial multiplier of total degree at most 4, strictly positive on every real positive semidefinite order-five matrix with positive diagonal, such that each of the five source gap polynomials becomes a sum of squares after Gram substitution?"
+        },
+        "dependencies": "Section 2.1 and Eq. (2.4) define the gaps. Proposition 2 and Corollary 4 give the common degree-five certificate and rule out degrees at most two. The companion feasibility point is needed to distinguish all three source values.",
+        "domains": "One real polynomial in twenty-five Gram entries and a finite collection of real-polynomial squares for each of the specified representation gaps.",
+        "evidence": {
+          "audit_sha256": "9ae4415987572e444dd15b0456e2b8abe2e77cd0502938084c52ebad38fdf6d2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "98b6910ccfe038a3f2173393823defb1c9f9f42973ab097c620cddd8f4612c9d"
+        },
+        "nonvacuity": "The degree-five product of the diagonal entries is a strictly positive common multiplier on the required domain. Corollary 4 rules out degree at most two, leaving the three alternatives asked by the source.",
+        "preparer": "site-publication-afa89185b1d040dac3432fa20659596f62160a11",
+        "reviewer": "site-review-JMAwGUlzV9vXMhdYLNadsl0hea6wtxd9QD7gPL-gS4U",
+        "source_sha256": "5a5ecd21a9eb1c53009acfd4f092101bb9ee10cd50004b398891939cdc40cf87",
+        "target_digest": "8fba73bfdf5a1404f87f70479a6359f97cca1c54b33a2ac622ac7eff96f49cd7"
+      },
+      "source": {
+        "authors": [
+          "Yair Lavi"
+        ],
+        "locator": "Section 5, p. 14, final question (least common multiplier degree), degree at most 4 feasibility",
+        "path": "README.md",
+        "prior_credit": "Lavi asks for the exact least degree in Section 5. Corollary 4 excludes every degree at most two and constructs a common multiplier of degree five.",
+        "revision": "afa89185b1d040dac3432fa20659596f62160a11",
+        "sha256": "5a5ecd21a9eb1c53009acfd4f092101bb9ee10cd50004b398891939cdc40cf87"
+      },
+      "state": "ready",
+      "target_digest": "8fba73bfdf5a1404f87f70479a6359f97cca1c54b33a2ac622ac7eff96f49cd7"
     }
   }
 }
