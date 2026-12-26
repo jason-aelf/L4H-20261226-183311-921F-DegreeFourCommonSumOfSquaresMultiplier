@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The fixed positivity test includes singular positive semidefinite matrices with nonzero column norms. A diagonal with zero entries lies outside the strict positivity domain but the polynomial identity remains global.",
+      "clause": "section-5-common-multiplier-degree",
+      "conclusion": "A positive answer leaves least degree three or four. A negative answer forces least degree five by the two bounds of Corollary 4.",
+      "definitions": "The real Gram substitution uses twenty-five independent frame entries. The source uses the five nontrivial non-sign Specht blocks. The Lean quadratic form uses their equivalent copies on the sign complement of the real regular representation.",
+      "dependencies": "The sign vector pairs to one with the identity coordinate. Subtracting this coordinate times the sign pairing gives a surjective projection onto the sign complement. Restricting to each block and summing the pullbacks through the fixed real block maps preserve polynomial sums of squares in both directions. The trivial component has zero gap. The determinant component is outside the five source gaps.",
+      "hypotheses": "One real multiplier of the specified total degree, measured before Gram substitution, is required. Strict positivity is tested on every positive-diagonal positive semidefinite matrix.",
+      "nonvacuity": "The product of the five diagonal entries is strictly positive on the stipulated domain. It supplies a feasible multiplier at degree five, establishing the meaning of this first threshold.",
+      "quantifiers": "There exists one common real polynomial of total degree at most four. It must work on all five source components, with all real frame and vector values represented as variables.",
+      "scope_and_credit": "The selected Section 5 asks for the least degree. This threshold is necessary to distinguish degree four from degree five independently of the lower threshold.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "98b6910ccfe038a3f2173393823defb1c9f9f42973ab097c620cddd8f4612c9d",
+  "repository": "lean4human/L4H-20261226-183311-921F-DegreeFourCommonSumOfSquaresMultiplier",
+  "reviewer_operation": "site-review-JMAwGUlzV9vXMhdYLNadsl0hea6wtxd9QD7gPL-gS4U",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "There exists one common real polynomial of total degree at most four. It must work on all five source components, with all real frame and vector values represented as variables. One real multiplier of the specified total degree, measured before Gram substitution, is required. Strict positivity is tested on every positive-diagonal positive semidefinite matrix. A positive answer leaves least degree three or four. A negative answer forces least degree five by the two bounds of Corollary 4. The sign vector pairs to one with the identity coordinate. Subtracting this coordinate times the sign pairing gives a surjective projection onto the sign complement. Restricting to each block and summing the pullbacks through the fixed real block maps preserve polynomial sums of squares in both directions. The trivial component has zero gap. The determinant component is outside the five source gaps. The selected Section 5 asks for the least degree. This threshold is necessary to distinguish degree four from degree five independently of the lower threshold.",
+  "source_digest": "5a5ecd21a9eb1c53009acfd4f092101bb9ee10cd50004b398891939cdc40cf87",
+  "target_id": "proposition"
+}
