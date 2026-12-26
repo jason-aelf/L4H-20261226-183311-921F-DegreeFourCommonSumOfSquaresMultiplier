@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-183311-921F-DegreeFourCommonSumOfSquaresMultiplier",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8fba73bfdf5a1404f87f70479a6359f97cca1c54b33a2ac622ac7eff96f49cd7",
+      "source": {
+        "revision": "afa89185b1d040dac3432fa20659596f62160a11",
+        "path": "README.md",
+        "sha256": "5a5ecd21a9eb1c53009acfd4f092101bb9ee10cd50004b398891939cdc40cf87",
+        "authors": [
+          "Yair Lavi"
+        ],
+        "locator": "Section 5, p. 14, final question (least common multiplier degree), degree at most 4 feasibility",
+        "prior_credit": "Lavi asks for the exact least degree in Section 5. Corollary 4 excludes every degree at most two and constructs a common multiplier of degree five."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a common real polynomial multiplier of total degree at most 4, strictly positive on every real positive semidefinite order-five matrix with positive diagonal, such that each of the five source gap polynomials becomes a sum of squares after Gram substitution?",
+          "title": "Common sum-of-squares multiplier feasibility at order five with degree at most 4",
+          "value": "A disproof forces the least degree to be five. A proof leaves three or four, to be separated by the degree-at-most-three companion question."
+        },
+        "zh": {
+          "statement": "是否存在一个总次数不超过 4 的公共实多项式乘子，在所有对角元严格为正的实五阶半正定矩阵上严格为正，并使原文五个间隙多项式在代入 Gram 矩阵后分别成为实多项式平方和？",
+          "title": "五阶公共平方和乘子的可行性（次数至多 4）",
+          "value": "若证明不可行，最小次数为五。若证明可行，最小次数为三或四，由次数至多三的配套问题区分。"
+        }
+      }
+    }
+  }
 }
