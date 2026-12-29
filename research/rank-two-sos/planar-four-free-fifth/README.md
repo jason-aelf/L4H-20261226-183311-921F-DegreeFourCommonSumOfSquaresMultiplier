@@ -62,3 +62,13 @@ Run with Python 3 from this directory:
 
     python3 -I standard/check.py
     python3 -I shape32/check.py
+
+## Lean verification of the height expansion
+
+`HeightExpansion.lean` verifies the Gram diagonal perturbation, the
+restriction to permutations fixing the lifted column, and the
+constant, quadratic and fourth-power terms in the product of two
+weighted permutation sums. It uses Lean 4.35.0 and Mathlib
+`56a005855ea17e0b0958f73ec801ae140b0a1679`.
+The representation branching arguments are in the proof notes.
+The rational Gram identities are checked by the Python replays above.
