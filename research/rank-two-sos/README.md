@@ -12,4 +12,6 @@ python3 research/rank-two-sos/one-fixed/audit_one_fixed.py
 
 The script reconstructs the exact coefficient identity for each of the four supplied Gram files. It uses the Python standard library.
 
+[RankTwoLift.lean](one-fixed/RankTwoLift.lean) verifies the row transformation and the fifth-power identity for any retained column and any weighted permutation sum. It was checked with Lean 4.35.0 and Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` using trust level zero and `leanchecker`. The four Gram identities are verified by the Python script above.
+
 Original documentation, verification code and Gram data in this directory are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
