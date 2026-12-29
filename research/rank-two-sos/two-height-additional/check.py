@@ -196,6 +196,7 @@ def verify(certificate, rhs, shape, omitted):
             for e, c in mul(features[i], features[j]).items():
                 coefficients[e] += factor * entry * c
     expected = {
+        (True, 0): [68, 64, 51, 46, 51, 46, 57, 50],
         (True, 2): [32, 26, 37, 34, 37, 34, 30, 28],
         (True, 4): [43, 52, 52, 39],
         ("311", 0): [90, 92, 70, 68, 70, 68, 80, 80],
@@ -214,8 +215,7 @@ def verify(certificate, rhs, shape, omitted):
 if __name__ == "__main__":
     for shape in (True, "311", "221"):
         name = "32" if shape is True else shape
-        omissions = (0, 2, 4) if isinstance(shape, str) else (2, 4)
-        for omitted in omissions:
+        for omitted in (0, 2, 4):
             path = Path(__file__).with_name(f"gram-{name}-{omitted + 1}.json")
             print(f"shape {name}, omitted {omitted + 1}")
             verify(json.loads(path.read_text()), polynomial(shape, omitted), shape, omitted)
